@@ -54,3 +54,6 @@
 * [Проект на Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2197065)
 * [Проект на GitHub](https://github.com/RamSaw/CryptoGlass)
 * [Google Drive директория](https://drive.google.com/open?id=15N1LhDvfXww5EgtjR7jEpyM9ZrCg9sBw)
+
+## Screen Flow
+![screenflow](https://user-images.githubusercontent.com/22059171/45967239-0fc2ed00-c036-11e8-9be2-b8387c188602.png)
