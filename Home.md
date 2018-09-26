@@ -58,4 +58,4 @@
 * [Риски](https://docs.google.com/document/d/1Nm1HhLMFoNOH05xca82PrmnifBBZYPYWZO_K9vLeuoU/edit?usp=sharing)
 
 ## Screen Flow
-![screenflow](https://user-images.githubusercontent.com/22059171/45967239-0fc2ed00-c036-11e8-9be2-b8387c188602.png)
+![screenflow](https://user-images.githubusercontent.com/22059171/46107248-894c0e00-c1e3-11e8-82a7-3112ad723f1a.png)
