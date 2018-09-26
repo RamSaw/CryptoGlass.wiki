@@ -55,6 +55,7 @@
 * [Проект на GitHub](https://github.com/RamSaw/CryptoGlass)
 * [Google Drive директория](https://drive.google.com/open?id=15N1LhDvfXww5EgtjR7jEpyM9ZrCg9sBw)
 * [Макеты экранов](https://www.figma.com/file/0UMc6FE2wkF6HIatFECQEaFT/CryptoGlass)
+* [Риски](https://docs.google.com/document/d/1Nm1HhLMFoNOH05xca82PrmnifBBZYPYWZO_K9vLeuoU/edit?usp=sharing)
 
 ## Screen Flow
 ![screenflow](https://user-images.githubusercontent.com/22059171/45967239-0fc2ed00-c036-11e8-9be2-b8387c188602.png)
