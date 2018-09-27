@@ -56,6 +56,8 @@
 * [Google Drive директория](https://drive.google.com/open?id=15N1LhDvfXww5EgtjR7jEpyM9ZrCg9sBw)
 * [Макеты экранов](https://www.figma.com/file/0UMc6FE2wkF6HIatFECQEaFT/CryptoGlass)
 * [Риски](https://docs.google.com/document/d/1Nm1HhLMFoNOH05xca82PrmnifBBZYPYWZO_K9vLeuoU/edit?usp=sharing)
+* [TЗ](https://docs.google.com/document/d/1d6Ny84nOP7kQlPoAU9ep2bhQ_ddJimm8upid9uIRaWU/edit)
+
 
 ## Screen Flow
 ![screenflow](https://user-images.githubusercontent.com/22059171/46107248-894c0e00-c1e3-11e8-82a7-3112ad723f1a.png)
