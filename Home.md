@@ -61,3 +61,6 @@
 
 ## Screen Flow
 ![screenflow](https://user-images.githubusercontent.com/22059171/46107248-894c0e00-c1e3-11e8-82a7-3112ad723f1a.png)
+
+## Gantt's diagram
+https://drive.google.com/file/d/1un9-tFgkORX5SIg0L6wwfBScn7qh555y/view?usp=sharing
